@@ -1,0 +1,63 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Downloaded datasets and generated data
+data/raw/
+data/interim/
+data/processed/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Trained models and serialized estimators
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.joblib
+*.pkl
+
+# Generated experiment outputs
+artifacts/
+runs/
+mlruns/
+wandb/
+.dvc/cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+tmp/
+temp/
+

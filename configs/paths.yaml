@@ -1,0 +1,46 @@
+# All paths are relative to the project root unless explicitly stated otherwise.
+
+project:
+  root: "."
+
+data:
+  root: "data"
+  raw: "data/raw"
+  interim: "data/interim"
+  processed: "data/processed"
+
+  pklot:
+    root: "data/raw/pklot/PKLot"
+    frames: "data/raw/pklot/PKLot/PKLot"
+    segmented: "data/raw/pklot/PKLot/PKLotSegmented"
+
+  songdo:
+    root: "data/raw/songdo"
+    train:
+      root: "data/raw/songdo/train"
+      images: "data/raw/songdo/train/images"
+      labels: "data/raw/songdo/train/labels"
+      coco_annotations: "data/raw/songdo/train/coco_annotations.json"
+    test:
+      root: "data/raw/songdo/test"
+      images: "data/raw/songdo/test/images"
+      labels: "data/raw/songdo/test/labels"
+      coco_annotations: "data/raw/songdo/test/coco_annotations.json"
+    dataset_yaml: "data/raw/songdo/data.yaml"
+    class_names: "data/raw/songdo/names.txt"
+
+manifests:
+  pklot_frames: "data/interim/pklot_frames.parquet"
+  pklot_spaces: "data/interim/pklot_spaces.parquet"
+  pklot_parse_report: "artifacts/data_quality/pklot_parse_report.json"
+  pklot_split: "data/processed/splits/pklot_split.parquet"
+  pklot_split_report: "artifacts/data_quality/pklot_split_report.json"
+  pklot_crop_index: "data/processed/pklot_crop_index.parquet"
+  pklot_crop_report: "artifacts/data_quality/pklot_crop_report.json"
+  songdo_index: "data/interim/songdo_index.parquet"
+
+outputs:
+  artifacts: "artifacts"
+  models: "models"
+  reports: "reports"
+  notebooks: "notebooks"
