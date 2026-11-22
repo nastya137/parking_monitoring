@@ -44,3 +44,10 @@ outputs:
   models: "models"
   reports: "reports"
   notebooks: "notebooks"
+
+# Manual reference annotations for the georeferenced parking scene.
+geotiff_annotations:
+  image: "data/raw/geotiff/parking_spots.tif"
+  manual: "data/annotations/geotiff/parking_spots/central_v1.json"
+  processed: "data/processed/geotiff/parking_spots/central_v1"
+  previews: "artifacts/annotations/geotiff/parking_spots/central_v1"

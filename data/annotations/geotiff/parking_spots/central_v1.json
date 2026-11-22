@@ -1,0 +1,1032 @@
+{
+  "schema_version": 1,
+  "annotation_id": "parking_spots_central_v1",
+  "annotation_date": "2026-11-17",
+  "annotation_method": "assistant_manual_visual_annotation_at_native_resolution",
+  "review_status": "assistant_visual_reviewed; no independent human review yet",
+  "purpose": "development_reference; not an independent final test set",
+  "source": {
+    "image_id": "parking_spots",
+    "relative_path": "data/raw/geotiff/parking_spots.tif",
+    "url": "https://huggingface.co/datasets/giswqs/geospatial/resolve/main/parking_spots.tif",
+    "sha256": "7d3a4d31babae3bf9d3f9c2040c42649ed8379d877e8e16946f615a9a87054dc",
+    "width": 2626,
+    "height": 1479,
+    "crs": "EPSG:3857",
+    "affine_abcdef": [
+      0.07464843868970962,
+      0.0,
+      -10622353.8776,
+      0.0,
+      -0.0746434753212229,
+      3462472.759
+    ],
+    "acquisition_date": null,
+    "attribution_note": "GeoAI / giswqs sample; source raster visibly contains copyright 2025 Google. Copyright year is not an acquisition date."
+  },
+  "coordinate_convention": {
+    "order": "x=column, y=row, in the original full-resolution image",
+    "origin": "top-left outer corner of pixel (0,0); x right, y down",
+    "pixel_centre": "column+0.5, row+0.5",
+    "polygon_vertices": "continuous pixel-edge coordinates; no extra 0.5 offset",
+    "bbox": "xmin,ymin,xmax,ymax; xmax/ymax exclusive for raster crops",
+    "geojson": "WGS84 longitude,latitude; reproject from source CRS with always_xy=True"
+  },
+  "coverage": {
+    "roi_bbox_xyxy_px": [
+      1330,
+      700,
+      1550,
+      1155
+    ],
+    "description": "24 stalls in two facing columns in the lower part of the central parking strip",
+    "complete_vehicle_annotation_within_roi": true,
+    "complete_annotation_of_full_image": false,
+    "space_scope": "Only the 24 numbered stalls are labelled. Areas outside their polygons are not additional free spaces."
+  },
+  "annotation_rules": [
+    "occupied=1, free=0, determined visually without using model predictions.",
+    "Space polygons follow the centres of painted separator lines; open aisle ends and the internal boundary between facing rows are approximate.",
+    "Cars are assigned to the stall containing the main part of the vehicle. Minor overhang across a painted line does not occupy a second stall.",
+    "Vehicle polygons trace the visible body approximately; shadows and poles are excluded.",
+    "All six cars are clear in this ROI. No labels are inferred for tree-covered stalls elsewhere.",
+    "This is manual reference data for one scene, not detector output or a live parking measurement.",
+    "If these labels are used to train or tune the detector, evaluation must use separate imagery."
+  ],
+  "spaces": [
+    {
+      "space_id": "C-W01",
+      "row_index_north_to_south": 1,
+      "side": "W",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1372,
+          721
+        ],
+        [
+          1450,
+          722
+        ],
+        [
+          1450,
+          758
+        ],
+        [
+          1372,
+          755
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E01",
+      "row_index_north_to_south": 1,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1450,
+          722
+        ],
+        [
+          1528,
+          722
+        ],
+        [
+          1527,
+          758
+        ],
+        [
+          1450,
+          758
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W02",
+      "row_index_north_to_south": 2,
+      "side": "W",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1372,
+          755
+        ],
+        [
+          1450,
+          758
+        ],
+        [
+          1449,
+          792
+        ],
+        [
+          1370,
+          790
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E02",
+      "row_index_north_to_south": 2,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1450,
+          758
+        ],
+        [
+          1527,
+          758
+        ],
+        [
+          1526,
+          793
+        ],
+        [
+          1449,
+          792
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W03",
+      "row_index_north_to_south": 3,
+      "side": "W",
+      "occupied": 1,
+      "vehicle_ids": [
+        "V01"
+      ],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1370,
+          790
+        ],
+        [
+          1449,
+          792
+        ],
+        [
+          1449,
+          828
+        ],
+        [
+          1370,
+          826
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E03",
+      "row_index_north_to_south": 3,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1449,
+          792
+        ],
+        [
+          1526,
+          793
+        ],
+        [
+          1526,
+          828
+        ],
+        [
+          1449,
+          828
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W04",
+      "row_index_north_to_south": 4,
+      "side": "W",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1370,
+          826
+        ],
+        [
+          1449,
+          828
+        ],
+        [
+          1448,
+          864
+        ],
+        [
+          1370,
+          862
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E04",
+      "row_index_north_to_south": 4,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1449,
+          828
+        ],
+        [
+          1526,
+          828
+        ],
+        [
+          1525,
+          865
+        ],
+        [
+          1448,
+          864
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W05",
+      "row_index_north_to_south": 5,
+      "side": "W",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1370,
+          862
+        ],
+        [
+          1448,
+          864
+        ],
+        [
+          1448,
+          899
+        ],
+        [
+          1369,
+          897
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E05",
+      "row_index_north_to_south": 5,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1448,
+          864
+        ],
+        [
+          1525,
+          865
+        ],
+        [
+          1524,
+          900
+        ],
+        [
+          1448,
+          899
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W06",
+      "row_index_north_to_south": 6,
+      "side": "W",
+      "occupied": 1,
+      "vehicle_ids": [
+        "V02"
+      ],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1369,
+          897
+        ],
+        [
+          1448,
+          899
+        ],
+        [
+          1447,
+          935
+        ],
+        [
+          1368,
+          933
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E06",
+      "row_index_north_to_south": 6,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1448,
+          899
+        ],
+        [
+          1524,
+          900
+        ],
+        [
+          1523,
+          937
+        ],
+        [
+          1447,
+          935
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W07",
+      "row_index_north_to_south": 7,
+      "side": "W",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1368,
+          933
+        ],
+        [
+          1447,
+          935
+        ],
+        [
+          1447,
+          970
+        ],
+        [
+          1368,
+          968
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E07",
+      "row_index_north_to_south": 7,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1447,
+          935
+        ],
+        [
+          1523,
+          937
+        ],
+        [
+          1522,
+          972
+        ],
+        [
+          1447,
+          970
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W08",
+      "row_index_north_to_south": 8,
+      "side": "W",
+      "occupied": 1,
+      "vehicle_ids": [
+        "V03"
+      ],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1368,
+          968
+        ],
+        [
+          1447,
+          970
+        ],
+        [
+          1446,
+          1006
+        ],
+        [
+          1368,
+          1004
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E08",
+      "row_index_north_to_south": 8,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1447,
+          970
+        ],
+        [
+          1522,
+          972
+        ],
+        [
+          1521,
+          1008
+        ],
+        [
+          1446,
+          1006
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W09",
+      "row_index_north_to_south": 9,
+      "side": "W",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1368,
+          1004
+        ],
+        [
+          1446,
+          1006
+        ],
+        [
+          1446,
+          1041
+        ],
+        [
+          1367,
+          1039
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E09",
+      "row_index_north_to_south": 9,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1446,
+          1006
+        ],
+        [
+          1521,
+          1008
+        ],
+        [
+          1520,
+          1042
+        ],
+        [
+          1446,
+          1041
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W10",
+      "row_index_north_to_south": 10,
+      "side": "W",
+      "occupied": 1,
+      "vehicle_ids": [
+        "V04"
+      ],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1367,
+          1039
+        ],
+        [
+          1446,
+          1041
+        ],
+        [
+          1445,
+          1076
+        ],
+        [
+          1367,
+          1074
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E10",
+      "row_index_north_to_south": 10,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1446,
+          1041
+        ],
+        [
+          1520,
+          1042
+        ],
+        [
+          1519,
+          1077
+        ],
+        [
+          1445,
+          1076
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W11",
+      "row_index_north_to_south": 11,
+      "side": "W",
+      "occupied": 1,
+      "vehicle_ids": [
+        "V05"
+      ],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1367,
+          1074
+        ],
+        [
+          1445,
+          1076
+        ],
+        [
+          1445,
+          1112
+        ],
+        [
+          1366,
+          1110
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E11",
+      "row_index_north_to_south": 11,
+      "side": "E",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1445,
+          1076
+        ],
+        [
+          1519,
+          1077
+        ],
+        [
+          1518,
+          1113
+        ],
+        [
+          1445,
+          1112
+        ]
+      ]
+    },
+    {
+      "space_id": "C-W12",
+      "row_index_north_to_south": 12,
+      "side": "W",
+      "occupied": 0,
+      "vehicle_ids": [],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1366,
+          1110
+        ],
+        [
+          1445,
+          1112
+        ],
+        [
+          1444,
+          1147
+        ],
+        [
+          1366,
+          1145
+        ]
+      ]
+    },
+    {
+      "space_id": "C-E12",
+      "row_index_north_to_south": 12,
+      "side": "E",
+      "occupied": 1,
+      "vehicle_ids": [
+        "V06"
+      ],
+      "label_visibility": "clear",
+      "polygon_px": [
+        [
+          1445,
+          1112
+        ],
+        [
+          1518,
+          1113
+        ],
+        [
+          1517,
+          1148
+        ],
+        [
+          1444,
+          1147
+        ]
+      ]
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicle_id": "V01",
+      "space_id": "C-W03",
+      "appearance": "blue car",
+      "polygon_px": [
+        [
+          1370,
+          789
+        ],
+        [
+          1383,
+          786
+        ],
+        [
+          1415,
+          787
+        ],
+        [
+          1431,
+          793
+        ],
+        [
+          1436,
+          807
+        ],
+        [
+          1436,
+          822
+        ],
+        [
+          1424,
+          827
+        ],
+        [
+          1371,
+          826
+        ],
+        [
+          1363,
+          817
+        ],
+        [
+          1362,
+          800
+        ]
+      ],
+      "class_name": "car",
+      "class_id": 0,
+      "visibility": "clear",
+      "bbox_xyxy_px": [
+        1362,
+        786,
+        1436,
+        827
+      ]
+    },
+    {
+      "vehicle_id": "V02",
+      "space_id": "C-W06",
+      "appearance": "white car",
+      "polygon_px": [
+        [
+          1363,
+          899
+        ],
+        [
+          1373,
+          891
+        ],
+        [
+          1403,
+          892
+        ],
+        [
+          1426,
+          898
+        ],
+        [
+          1435,
+          906
+        ],
+        [
+          1439,
+          929
+        ],
+        [
+          1425,
+          931
+        ],
+        [
+          1371,
+          925
+        ],
+        [
+          1361,
+          919
+        ],
+        [
+          1360,
+          906
+        ]
+      ],
+      "class_name": "car",
+      "class_id": 0,
+      "visibility": "clear",
+      "bbox_xyxy_px": [
+        1360,
+        891,
+        1439,
+        931
+      ]
+    },
+    {
+      "vehicle_id": "V03",
+      "space_id": "C-W08",
+      "appearance": "dark car",
+      "polygon_px": [
+        [
+          1365,
+          973
+        ],
+        [
+          1379,
+          967
+        ],
+        [
+          1407,
+          968
+        ],
+        [
+          1426,
+          972
+        ],
+        [
+          1435,
+          981
+        ],
+        [
+          1436,
+          993
+        ],
+        [
+          1427,
+          1001
+        ],
+        [
+          1370,
+          1002
+        ],
+        [
+          1362,
+          994
+        ],
+        [
+          1362,
+          981
+        ]
+      ],
+      "class_name": "car",
+      "class_id": 0,
+      "visibility": "clear",
+      "bbox_xyxy_px": [
+        1362,
+        967,
+        1436,
+        1002
+      ]
+    },
+    {
+      "vehicle_id": "V04",
+      "space_id": "C-W10",
+      "appearance": "grey car",
+      "polygon_px": [
+        [
+          1372,
+          1038
+        ],
+        [
+          1380,
+          1035
+        ],
+        [
+          1413,
+          1037
+        ],
+        [
+          1430,
+          1043
+        ],
+        [
+          1433,
+          1055
+        ],
+        [
+          1432,
+          1065
+        ],
+        [
+          1425,
+          1072
+        ],
+        [
+          1380,
+          1071
+        ],
+        [
+          1370,
+          1063
+        ],
+        [
+          1368,
+          1049
+        ]
+      ],
+      "class_name": "car",
+      "class_id": 0,
+      "visibility": "clear",
+      "bbox_xyxy_px": [
+        1368,
+        1035,
+        1433,
+        1072
+      ]
+    },
+    {
+      "vehicle_id": "V05",
+      "space_id": "C-W11",
+      "appearance": "dark car",
+      "polygon_px": [
+        [
+          1360,
+          1075
+        ],
+        [
+          1370,
+          1069
+        ],
+        [
+          1407,
+          1070
+        ],
+        [
+          1424,
+          1076
+        ],
+        [
+          1430,
+          1085
+        ],
+        [
+          1430,
+          1099
+        ],
+        [
+          1419,
+          1107
+        ],
+        [
+          1370,
+          1108
+        ],
+        [
+          1358,
+          1100
+        ],
+        [
+          1356,
+          1087
+        ]
+      ],
+      "class_name": "car",
+      "class_id": 0,
+      "visibility": "clear",
+      "bbox_xyxy_px": [
+        1356,
+        1069,
+        1430,
+        1108
+      ]
+    },
+    {
+      "vehicle_id": "V06",
+      "space_id": "C-E12",
+      "appearance": "white car",
+      "polygon_px": [
+        [
+          1455,
+          1107
+        ],
+        [
+          1467,
+          1106
+        ],
+        [
+          1502,
+          1109
+        ],
+        [
+          1511,
+          1116
+        ],
+        [
+          1514,
+          1132
+        ],
+        [
+          1507,
+          1140
+        ],
+        [
+          1480,
+          1137
+        ],
+        [
+          1457,
+          1133
+        ],
+        [
+          1449,
+          1125
+        ],
+        [
+          1449,
+          1116
+        ]
+      ],
+      "class_name": "car",
+      "class_id": 0,
+      "visibility": "clear",
+      "bbox_xyxy_px": [
+        1449,
+        1106,
+        1514,
+        1140
+      ]
+    }
+  ]
+}
