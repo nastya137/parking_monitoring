@@ -37,6 +37,9 @@ manifests:
   pklot_split_report: "artifacts/data_quality/pklot_split_report.json"
   pklot_crop_index: "data/processed/pklot_crop_index.parquet"
   pklot_crop_report: "artifacts/data_quality/pklot_crop_report.json"
+  pklot_temporal: "data/processed/temporal/pklot_occupancy.parquet"
+  pklot_temporal_report: "artifacts/data_quality/pklot_temporal_report.json"
+  pklot_daily_profiles: "data/processed/temporal/pklot_daily_profiles.parquet"
   songdo_index: "data/interim/songdo_index.parquet"
 
 outputs:
